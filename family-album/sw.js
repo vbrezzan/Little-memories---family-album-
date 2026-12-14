@@ -1,4 +1,4 @@
-const CACHE='little-moments-family-pwa-v61';
+const CACHE='little-moments-family-pwa-v62';
 const FILES=['./','./index.html','./manifest.webmanifest','./family-icon.svg'];
 self.addEventListener('install',event=>{
   event.waitUntil(
